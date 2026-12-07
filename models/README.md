@@ -79,7 +79,9 @@ GitHub يرفض الملفات التي تتجاوز 100MB في Git العادي
 ```bash
 git lfs install
 git lfs track "models/*.pt" "models/*.safetensors"
-git add .gitattributes models/model_final_main.pt models/model.safetensors
+git add .gitattributes
+# .gitignore يستثني الأوزان افتراضيًا، لذا استخدم -f بعد مراجعة الحصة
+git add -f models/model_final_main.pt models/model.safetensors
 git commit -m "Add model weights via Git LFS"
 git push
 ```

@@ -66,7 +66,7 @@ python training/pipeline.py \
   --scale 1.0 \
   --workdir /content/arabic_gpt_work \
   --run-name main \
-  --tokenizer-chars 150000000 \
+  --tokenizer-chars 300000000 \
   --train-hours 6 \
   --max-wall-hours 10.5
 ```
@@ -89,7 +89,7 @@ python training/pipeline.py --preset t4 --workdir /content/arabic_gpt_work
 | `probe` | فحص المصادر والتأكد من إمكانية الوصول | تقرير probe |
 | `ingest` | تنزيل/بث النصوص، التنظيف، الترشيح، تقسيم shards | `raw/*.bin` + manifest |
 | `dedup` | MinHash LSH (5-gram، 112 perm، 14 band) لإزالة التكرار | shards منقّاة + تقرير |
-| `tokenizer` | تدريب BPE بحجم 32,768 على 150M حرف | `artifacts/tokenizer.json` |
+| `tokenizer` | تدريب BPE بحجم 32,768 على 300M حرف | `artifacts/tokenizer.json` |
 | `pack` | ترميز النصوص وتجميعها في نوافذ 1024 | `train/`, `test/` |
 | `manifest` | توثيق أحجام/بصمات shards | `manifest.json` |
 | `data_backup` | نسخ احتياطي للبيانات إلى Drive | نسخة Drive |
