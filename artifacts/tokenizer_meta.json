@@ -1,0 +1,7 @@
+{
+  "vocab_size": 32768,
+  "eos_id": 0,
+  "sha256": "b6bba6319000c96c9c4d177ecc724473fadae481955873dd2f8095d8645eb9bb",
+  "train_chars": 300000000,
+  "train_seconds": 176.1
+}

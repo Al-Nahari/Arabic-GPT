@@ -1,0 +1,17 @@
+{
+  "wikipedia_ar": {
+    "docs_in": 120908,
+    "docs_out": 120462,
+    "removed_pct": 0.37
+  },
+  "fineweb2_arb": {
+    "docs_in": 505585,
+    "docs_out": 505017,
+    "removed_pct": 0.11
+  },
+  "hplt2_ara": {
+    "docs_in": 185152,
+    "docs_out": 184625,
+    "removed_pct": 0.28
+  }
+}

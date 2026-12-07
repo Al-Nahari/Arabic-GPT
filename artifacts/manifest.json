@@ -1,0 +1,58 @@
+{
+  "created_utc": "2026-12-05T23:40:45Z",
+  "tokenizer_sha256": "b6bba6319000c96c9c4d177ecc724473fadae481955873dd2f8095d8645eb9bb",
+  "shards": {
+    "test/fineweb2_arb/part-00000.bin": {
+      "bytes": 9398310,
+      "sha256": "cce12284742f6ceac23a7625d946b46fce384fdc22a2140b4f8c30588c0f436a"
+    },
+    "test/hplt2_ara/part-00000.bin": {
+      "bytes": 3689386,
+      "sha256": "87d44905a73069946b32d39c02641fc6307f4f2932ff30c0f046f7ea6456a20c"
+    },
+    "test/wikipedia_ar/part-00000.bin": {
+      "bytes": 1270344,
+      "sha256": "3105cbefbe9e13ee3742b4d37bc175cf6ead4ab373f41f296e438468abcd6f6a"
+    },
+    "train/fineweb2_arb/part-00000.bin": {
+      "bytes": 200015620,
+      "sha256": "ac4a8bde203264dfb4a1f3097d1705dad2c8fa9a60665bd0c763ec6bb3d808ce"
+    },
+    "train/fineweb2_arb/part-00001.bin": {
+      "bytes": 200000278,
+      "sha256": "4bfd98b86b319e87b2288dacddc84bd8676e7c6a2f676fccc197f2983e39dc43"
+    },
+    "train/fineweb2_arb/part-00002.bin": {
+      "bytes": 200000066,
+      "sha256": "d5610dc4e46ea73f3f691039075435f0b6433044ffff43e215dbc27438e2b74f"
+    },
+    "train/fineweb2_arb/part-00003.bin": {
+      "bytes": 66211636,
+      "sha256": "ffa3aa047a1f27fb7aedb3fd68a90c79cb35e549e5ef560af3985085512771d3"
+    },
+    "train/hplt2_ara/part-00000.bin": {
+      "bytes": 200003150,
+      "sha256": "884ce65c352a0aff52cb49f841c693a268f6e5bd729adf9cac282a944ed8cdb7"
+    },
+    "train/hplt2_ara/part-00001.bin": {
+      "bytes": 85457892,
+      "sha256": "7adf09f450d371ab35f1c1585f3fa5ba015e7c5c60e8f5c79b3a5d535dc39d8a"
+    },
+    "train/wikipedia_ar/part-00000.bin": {
+      "bytes": 85494076,
+      "sha256": "c99647488e558e3f3a918ce31f71557a85ea87d8251e72a0259d8b00687d9382"
+    },
+    "val/fineweb2_arb/part-00000.bin": {
+      "bytes": 8886134,
+      "sha256": "779600152186901d770a0401dca7a77ee6fd025a130d4e2b9687d75c804937f0"
+    },
+    "val/hplt2_ara/part-00000.bin": {
+      "bytes": 4021570,
+      "sha256": "26cedd94b994bb2bbb76c51e9255ab8f78092c1730a8a5b8c184f3820d10c1bd"
+    },
+    "val/wikipedia_ar/part-00000.bin": {
+      "bytes": 1078744,
+      "sha256": "972d8d0ef84f03934e587174e0a396598cc5db2c58192cf931424a8e6825fd8c"
+    }
+  }
+}

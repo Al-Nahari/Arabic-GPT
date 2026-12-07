@@ -1,0 +1,5 @@
+# مِداد — Arabic GPT Studio
+# تشغيل: pip install -r requirements.txt
+flask>=3.0
+torch>=2.1
+tokenizers>=0.20

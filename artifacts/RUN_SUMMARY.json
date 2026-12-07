@@ -1,0 +1,58 @@
+{
+  "run_name": "main",
+  "preset": "t4",
+  "scale": 1.0,
+  "params": 34479360,
+  "train_tokens": 499908608,
+  "test_eval": {
+    "per_source": {
+      "fineweb2_arb": {
+        "loss": 4.178257236035983,
+        "ppl": 65.25203516835313,
+        "bpb": 0.8094650088298871,
+        "tokens": 4699136
+      },
+      "hplt2_ara": {
+        "loss": 4.435544124118227,
+        "ppl": 84.39803540324256,
+        "bpb": 0.9151709518675004,
+        "tokens": 1844224
+      },
+      "wikipedia_ar": {
+        "loss": 3.6553589928534724,
+        "ppl": 38.681404970856605,
+        "bpb": 0.7497914715943355,
+        "tokens": 634880
+      }
+    },
+    "mixture": {
+      "loss": 4.204682871595849,
+      "ppl": 66.9993469009103,
+      "bpb": 0.8325712935317156
+    }
+  },
+  "generation_quality": [
+    {
+      "temperature": 0.6,
+      "distinct_1": 0.643,
+      "distinct_2": 0.868,
+      "repeat_4gram": 0.028,
+      "arabic_ratio": 1.0
+    },
+    {
+      "temperature": 0.8,
+      "distinct_1": 0.731,
+      "distinct_2": 0.93,
+      "repeat_4gram": 0.01,
+      "arabic_ratio": 0.979
+    },
+    {
+      "temperature": 1.0,
+      "distinct_1": 0.851,
+      "distinct_2": 0.992,
+      "repeat_4gram": 0.0,
+      "arabic_ratio": 1.0
+    }
+  ],
+  "created_utc": "2026-12-06T21:01:38Z"
+}
